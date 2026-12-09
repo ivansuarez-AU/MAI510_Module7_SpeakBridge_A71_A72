@@ -1,0 +1,1221 @@
+﻿pair_id,english,spanish,origin
+P0001,They have a ticket.,Ellos tienen un boleto.,generated_template
+P0002,The student like a ticket.,El estudiante prefiere un boleto.,generated_template
+P0003,They see a receipt.,Ellos ven un recibo.,generated_template
+P0004,We see a ticket.,Nosotros vemos un boleto.,generated_template
+P0005,The customer need water.,El cliente necesita agua.,generated_template
+P0006,The teacher have a coffee.,El profesor tiene un café.,generated_template
+P0007,The student like a computer.,El estudiante prefiere una computadora.,generated_template
+P0008,The driver see a taxi.,El conductor ve un taxi.,generated_template
+P0009,We like a newspaper.,Nosotros preferimos un periódico.,generated_template
+P0010,The teacher have an umbrella.,El profesor tiene un paraguas.,generated_template
+P0011,The teacher buy water.,El profesor compra agua.,generated_template
+P0012,The student need a taxi.,El estudiante necesita un taxi.,generated_template
+P0013,We like water.,Nosotros preferimos agua.,generated_template
+P0014,I want a computer.,Yo quiero una computadora.,generated_template
+P0015,My sister want a room.,Mi hermana quiere una habitación.,generated_template
+P0016,I see a sandwich.,Yo veo un sándwich.,generated_template
+P0017,The teacher have a book.,El profesor tiene un libro.,generated_template
+P0018,You buy a map.,Tú compras un mapa.,generated_template
+P0019,The customer buy a receipt.,El cliente compra un recibo.,generated_template
+P0020,The student buy a chair.,El estudiante compra una silla.,generated_template
+P0021,My brother see a book.,Mi hermano ve un libro.,generated_template
+P0022,My brother buy a table.,Mi hermano compra una mesa.,generated_template
+P0023,The driver want a newspaper.,El conductor quiere un periódico.,generated_template
+P0024,I need a phone.,Yo necesito un teléfono.,generated_template
+P0025,I like a phone.,Yo prefiero un teléfono.,generated_template
+P0026,The teacher buy a book.,El profesor compra un libro.,generated_template
+P0027,You see water.,Tú ves agua.,generated_template
+P0028,You buy a book.,Tú compras un libro.,generated_template
+P0029,My sister like a bag.,Mi hermana prefiere una bolsa.,generated_template
+P0030,My brother like a table.,Mi hermano prefiere una mesa.,generated_template
+P0031,The student like a sandwich.,El estudiante prefiere un sándwich.,generated_template
+P0032,They need a map.,Ellos necesitan un mapa.,generated_template
+P0033,You buy the address.,Tú compras la dirección.,generated_template
+P0034,The student want a reservation.,El estudiante quiere una reserva.,generated_template
+P0035,My sister see a reservation.,Mi hermana ve una reserva.,generated_template
+P0036,The student see a chair.,El estudiante ve una silla.,generated_template
+P0037,My sister have a map.,Mi hermana tiene un mapa.,generated_template
+P0038,The customer have a computer.,El cliente tiene una computadora.,generated_template
+P0039,The student want a book.,El estudiante quiere un libro.,generated_template
+P0040,We buy a newspaper.,Nosotros compramos un periódico.,generated_template
+P0041,My brother like a newspaper.,Mi hermano prefiere un periódico.,generated_template
+P0042,My sister want a newspaper.,Mi hermana quiere un periódico.,generated_template
+P0043,The driver like a book.,El conductor prefiere un libro.,generated_template
+P0044,My brother have a newspaper.,Mi hermano tiene un periódico.,generated_template
+P0045,They see a sandwich.,Ellos ven un sándwich.,generated_template
+P0046,We need a phone.,Nosotros necesitamos un teléfono.,generated_template
+P0047,I have a room.,Yo tengo una habitación.,generated_template
+P0048,The student like a bag.,El estudiante prefiere una bolsa.,generated_template
+P0049,My brother need an umbrella.,Mi hermano necesita un paraguas.,generated_template
+P0050,They want a computer.,Ellos quieren una computadora.,generated_template
+P0051,The customer need a book.,El cliente necesita un libro.,generated_template
+P0052,You buy a room.,Tú compras una habitación.,generated_template
+P0053,The student want a ticket.,El estudiante quiere un boleto.,generated_template
+P0054,My brother buy the address.,Mi hermano compra la dirección.,generated_template
+P0055,They like a receipt.,Ellos prefieren un recibo.,generated_template
+P0056,They like a ticket.,Ellos prefieren un boleto.,generated_template
+P0057,The student need a sandwich.,El estudiante necesita un sándwich.,generated_template
+P0058,We buy water.,Nosotros compramos agua.,generated_template
+P0059,I need a reservation.,Yo necesito una reserva.,generated_template
+P0060,The customer want a newspaper.,El cliente quiere un periódico.,generated_template
+P0061,The driver need a receipt.,El conductor necesita un recibo.,generated_template
+P0062,The customer want water.,El cliente quiere agua.,generated_template
+P0063,I need a pen.,Yo necesito un bolígrafo.,generated_template
+P0064,My sister buy a coffee.,Mi hermana compra un café.,generated_template
+P0065,My sister want a pen.,Mi hermana quiere un bolígrafo.,generated_template
+P0066,My sister like a pen.,Mi hermana prefiere un bolígrafo.,generated_template
+P0067,The driver need some help.,El conductor necesita algo de ayuda.,generated_template
+P0068,Do you speak English?,¿Hablas inglés?,handwritten_extra
+P0069,They like a room.,Ellos prefieren una habitación.,generated_template
+P0070,My brother see a room.,Mi hermano ve una habitación.,generated_template
+P0071,The teacher need a newspaper.,El profesor necesita un periódico.,generated_template
+P0072,We buy a coffee.,Nosotros compramos un café.,generated_template
+P0073,The teacher need a bag.,El profesor necesita una bolsa.,generated_template
+P0074,My sister see a room.,Mi hermana ve una habitación.,generated_template
+P0075,The student need a bag.,El estudiante necesita una bolsa.,generated_template
+P0076,My sister want the address.,Mi hermana quiere la dirección.,generated_template
+P0077,My sister need a phone.,Mi hermana necesita un teléfono.,generated_template
+P0078,The customer like a ticket.,El cliente prefiere un boleto.,generated_template
+P0079,I see the address.,Yo veo la dirección.,generated_template
+P0080,We need a pen.,Nosotros necesitamos un bolígrafo.,generated_template
+P0081,The student see a table.,El estudiante ve una mesa.,generated_template
+P0082,You buy a taxi.,Tú compras un taxi.,generated_template
+P0083,I need water.,Yo necesito agua.,generated_template
+P0084,We need water.,Nosotros necesitamos agua.,generated_template
+P0085,The teacher want a pen.,El profesor quiere un bolígrafo.,generated_template
+P0086,The customer like a coffee.,El cliente prefiere un café.,generated_template
+P0087,I buy a sandwich.,Yo compro un sándwich.,generated_template
+P0088,The teacher see a computer.,El profesor ve una computadora.,generated_template
+P0089,They see a table.,Ellos ven una mesa.,generated_template
+P0090,The driver like a table.,El conductor prefiere una mesa.,generated_template
+P0091,The teacher see a sandwich.,El profesor ve un sándwich.,generated_template
+P0092,My brother have a sandwich.,Mi hermano tiene un sándwich.,generated_template
+P0093,The customer have an umbrella.,El cliente tiene un paraguas.,generated_template
+P0094,The teacher want a coffee.,El profesor quiere un café.,generated_template
+P0095,We like a bag.,Nosotros preferimos una bolsa.,generated_template
+P0096,My sister have a table.,Mi hermana tiene una mesa.,generated_template
+P0097,I buy a reservation.,Yo compro una reserva.,generated_template
+P0098,You see a coffee.,Tú ves un café.,generated_template
+P0099,My sister buy a computer.,Mi hermana compra una computadora.,generated_template
+P0100,The student want a phone.,El estudiante quiere un teléfono.,generated_template
+P0101,You buy an umbrella.,Tú compras un paraguas.,generated_template
+P0102,The driver have a sandwich.,El conductor tiene un sándwich.,generated_template
+P0103,The driver buy a bag.,El conductor compra una bolsa.,generated_template
+P0104,You need water.,Tú necesitas agua.,generated_template
+P0105,My brother like a computer.,Mi hermano prefiere una computadora.,generated_template
+P0106,The customer want a chair.,El cliente quiere una silla.,generated_template
+P0107,The driver like water.,El conductor prefiere agua.,generated_template
+P0108,We want the address.,Nosotros queremos la dirección.,generated_template
+P0109,My brother need a room.,Mi hermano necesita una habitación.,generated_template
+P0110,We see an umbrella.,Nosotros vemos un paraguas.,generated_template
+P0111,Close the door.,Cierra la puerta.,handwritten_extra
+P0112,You like water.,Tú prefieres agua.,generated_template
+P0113,They need a reservation.,Ellos necesitan una reserva.,generated_template
+P0114,The driver need a chair.,El conductor necesita una silla.,generated_template
+P0115,I buy a newspaper.,Yo compro un periódico.,generated_template
+P0116,The customer like a phone.,El cliente prefiere un teléfono.,generated_template
+P0117,The student need a ticket.,El estudiante necesita un boleto.,generated_template
+P0118,The teacher want a table.,El profesor quiere una mesa.,generated_template
+P0119,The teacher like a taxi.,El profesor prefiere un taxi.,generated_template
+P0120,The customer have a phone.,El cliente tiene un teléfono.,generated_template
+P0121,My brother need a bag.,Mi hermano necesita una bolsa.,generated_template
+P0122,The customer see a sandwich.,El cliente ve un sándwich.,generated_template
+P0123,They buy a ticket.,Ellos compran un boleto.,generated_template
+P0124,The student like a chair.,El estudiante prefiere una silla.,generated_template
+P0125,The driver like a phone.,El conductor prefiere un teléfono.,generated_template
+P0126,We want a map.,Nosotros queremos un mapa.,generated_template
+P0127,You like a pen.,Tú prefieres un bolígrafo.,generated_template
+P0128,My sister like a receipt.,Mi hermana prefiere un recibo.,generated_template
+P0129,I see a coffee.,Yo veo un café.,generated_template
+P0130,I like a newspaper.,Yo prefiero un periódico.,generated_template
+P0131,They have an umbrella.,Ellos tienen un paraguas.,generated_template
+P0132,They have a newspaper.,Ellos tienen un periódico.,generated_template
+P0133,The customer need a bag.,El cliente necesita una bolsa.,generated_template
+P0134,You have a chair.,Tú tienes una silla.,generated_template
+P0135,My brother need a sandwich.,Mi hermano necesita un sándwich.,generated_template
+P0136,They like a newspaper.,Ellos prefieren un periódico.,generated_template
+P0137,My brother see a receipt.,Mi hermano ve un recibo.,generated_template
+P0138,The driver need a coffee.,El conductor necesita un café.,generated_template
+P0139,My brother want the address.,Mi hermano quiere la dirección.,generated_template
+P0140,We need a book.,Nosotros necesitamos un libro.,generated_template
+P0141,My sister buy a book.,Mi hermana compra un libro.,generated_template
+P0142,We want a room.,Nosotros queremos una habitación.,generated_template
+P0143,My sister like a computer.,Mi hermana prefiere una computadora.,generated_template
+P0144,You see a book.,Tú ves un libro.,generated_template
+P0145,The student have some help.,El estudiante tiene algo de ayuda.,generated_template
+P0146,My brother need a computer.,Mi hermano necesita una computadora.,generated_template
+P0147,They see a bag.,Ellos ven una bolsa.,generated_template
+P0148,The driver need the address.,El conductor necesita la dirección.,generated_template
+P0149,This is important.,Esto es importante.,handwritten_extra
+P0150,My brother like the address.,Mi hermano prefiere la dirección.,generated_template
+P0151,The customer need a pen.,El cliente necesita un bolígrafo.,generated_template
+P0152,The student need a table.,El estudiante necesita una mesa.,generated_template
+P0153,The teacher need a ticket.,El profesor necesita un boleto.,generated_template
+P0154,My brother see a reservation.,Mi hermano ve una reserva.,generated_template
+P0155,My brother see a table.,Mi hermano ve una mesa.,generated_template
+P0156,My sister buy a ticket.,Mi hermana compra un boleto.,generated_template
+P0157,You have the address.,Tú tienes la dirección.,generated_template
+P0158,You see a pen.,Tú ves un bolígrafo.,generated_template
+P0159,You want a computer.,Tú quieres una computadora.,generated_template
+P0160,My sister need a table.,Mi hermana necesita una mesa.,generated_template
+P0161,My sister need a book.,Mi hermana necesita un libro.,generated_template
+P0162,The teacher need the address.,El profesor necesita la dirección.,generated_template
+P0163,The student see a book.,El estudiante ve un libro.,generated_template
+P0164,The customer see a bag.,El cliente ve una bolsa.,generated_template
+P0165,I like a coffee.,Yo prefiero un café.,generated_template
+P0166,The customer like a chair.,El cliente prefiere una silla.,generated_template
+P0167,The driver see a newspaper.,El conductor ve un periódico.,generated_template
+P0168,The customer buy a computer.,El cliente compra una computadora.,generated_template
+P0169,I buy a phone.,Yo compro un teléfono.,generated_template
+P0170,My brother need a coffee.,Mi hermano necesita un café.,generated_template
+P0171,They like an umbrella.,Ellos prefieren un paraguas.,generated_template
+P0172,My brother want a sandwich.,Mi hermano quiere un sándwich.,generated_template
+P0173,The driver see a reservation.,El conductor ve una reserva.,generated_template
+P0174,You need an umbrella.,Tú necesitas un paraguas.,generated_template
+P0175,I buy a receipt.,Yo compro un recibo.,generated_template
+P0176,The customer need some help.,El cliente necesita algo de ayuda.,generated_template
+P0177,We like a computer.,Nosotros preferimos una computadora.,generated_template
+P0178,The customer buy a pen.,El cliente compra un bolígrafo.,generated_template
+P0179,The customer like a pen.,El cliente prefiere un bolígrafo.,generated_template
+P0180,The customer like the address.,El cliente prefiere la dirección.,generated_template
+P0181,The driver buy a receipt.,El conductor compra un recibo.,generated_template
+P0182,The driver want a map.,El conductor quiere un mapa.,generated_template
+P0183,I see a ticket.,Yo veo un boleto.,generated_template
+P0184,The student need a map.,El estudiante necesita un mapa.,generated_template
+P0185,My sister see a phone.,Mi hermana ve un teléfono.,generated_template
+P0186,The driver want a book.,El conductor quiere un libro.,generated_template
+P0187,The driver like a taxi.,El conductor prefiere un taxi.,generated_template
+P0188,We like a coffee.,Nosotros preferimos un café.,generated_template
+P0189,We see a book.,Nosotros vemos un libro.,generated_template
+P0190,The student need a chair.,El estudiante necesita una silla.,generated_template
+P0191,The customer buy a phone.,El cliente compra un teléfono.,generated_template
+P0192,The driver see a book.,El conductor ve un libro.,generated_template
+P0193,You need a book.,Tú necesitas un libro.,generated_template
+P0194,We want a computer.,Nosotros queremos una computadora.,generated_template
+P0195,My brother want water.,Mi hermano quiere agua.,generated_template
+P0196,The student buy a pen.,El estudiante compra un bolígrafo.,generated_template
+P0197,The customer want a pen.,El cliente quiere un bolígrafo.,generated_template
+P0198,The student see a ticket.,El estudiante ve un boleto.,generated_template
+P0199,My sister see a map.,Mi hermana ve un mapa.,generated_template
+P0200,The customer want a ticket.,El cliente quiere un boleto.,generated_template
+P0201,The customer want a reservation.,El cliente quiere una reserva.,generated_template
+P0202,The driver need a sandwich.,El conductor necesita un sándwich.,generated_template
+P0203,The customer like water.,El cliente prefiere agua.,generated_template
+P0204,They buy a newspaper.,Ellos compran un periódico.,generated_template
+P0205,The driver like a computer.,El conductor prefiere una computadora.,generated_template
+P0206,We buy a table.,Nosotros compramos una mesa.,generated_template
+P0207,They buy a map.,Ellos compran un mapa.,generated_template
+P0208,You buy a computer.,Tú compras una computadora.,generated_template
+P0209,My sister like water.,Mi hermana prefiere agua.,generated_template
+P0210,The driver buy a coffee.,El conductor compra un café.,generated_template
+P0211,The student want a sandwich.,El estudiante quiere un sándwich.,generated_template
+P0212,The driver buy a pen.,El conductor compra un bolígrafo.,generated_template
+P0213,The driver need a newspaper.,El conductor necesita un periódico.,generated_template
+P0214,The driver like a newspaper.,El conductor prefiere un periódico.,generated_template
+P0215,The teacher have a newspaper.,El profesor tiene un periódico.,generated_template
+P0216,They buy a bag.,Ellos compran una bolsa.,generated_template
+P0217,We like a room.,Nosotros preferimos una habitación.,generated_template
+P0218,My brother want a bag.,Mi hermano quiere una bolsa.,generated_template
+P0219,The driver want a coffee.,El conductor quiere un café.,generated_template
+P0220,You want a taxi.,Tú quieres un taxi.,generated_template
+P0221,They have a sandwich.,Ellos tienen un sándwich.,generated_template
+P0222,The teacher see a ticket.,El profesor ve un boleto.,generated_template
+P0223,The student want a computer.,El estudiante quiere una computadora.,generated_template
+P0224,The student need a book.,El estudiante necesita un libro.,generated_template
+P0225,You need a sandwich.,Tú necesitas un sándwich.,generated_template
+P0226,My brother want a book.,Mi hermano quiere un libro.,generated_template
+P0227,You want water.,Tú quieres agua.,generated_template
+P0228,My brother want a table.,Mi hermano quiere una mesa.,generated_template
+P0229,They see some help.,Ellos ven algo de ayuda.,generated_template
+P0230,The customer like a map.,El cliente prefiere un mapa.,generated_template
+P0231,I like a table.,Yo prefiero una mesa.,generated_template
+P0232,The teacher like some help.,El profesor prefiere algo de ayuda.,generated_template
+P0233,You need a table.,Tú necesitas una mesa.,generated_template
+P0234,My sister want some help.,Mi hermana quiere algo de ayuda.,generated_template
+P0235,I have a chair.,Yo tengo una silla.,generated_template
+P0236,The customer want a receipt.,El cliente quiere un recibo.,generated_template
+P0237,We buy a ticket.,Nosotros compramos un boleto.,generated_template
+P0238,I want a taxi.,Yo quiero un taxi.,generated_template
+P0239,You need a pen.,Tú necesitas un bolígrafo.,generated_template
+P0240,You have a coffee.,Tú tienes un café.,generated_template
+P0241,The teacher buy a computer.,El profesor compra una computadora.,generated_template
+P0242,They see water.,Ellos ven agua.,generated_template
+P0243,They want a reservation.,Ellos quieren una reserva.,generated_template
+P0244,You have a table.,Tú tienes una mesa.,generated_template
+P0245,The driver buy a computer.,El conductor compra una computadora.,generated_template
+P0246,The driver see a coffee.,El conductor ve un café.,generated_template
+P0247,The teacher want a receipt.,El profesor quiere un recibo.,generated_template
+P0248,They like a sandwich.,Ellos prefieren un sándwich.,generated_template
+P0249,The student have a table.,El estudiante tiene una mesa.,generated_template
+P0250,The customer need a sandwich.,El cliente necesita un sándwich.,generated_template
+P0251,I buy the address.,Yo compro la dirección.,generated_template
+P0252,They need a ticket.,Ellos necesitan un boleto.,generated_template
+P0253,They see the address.,Ellos ven la dirección.,generated_template
+P0254,I like a map.,Yo prefiero un mapa.,generated_template
+P0255,I want a book.,Yo quiero un libro.,generated_template
+P0256,The driver want the address.,El conductor quiere la dirección.,generated_template
+P0257,The teacher buy a chair.,El profesor compra una silla.,generated_template
+P0258,Please speak slowly.,"Por favor, habla despacio.",handwritten_extra
+P0259,I have a reservation.,Yo tengo una reserva.,generated_template
+P0260,The student like a book.,El estudiante prefiere un libro.,generated_template
+P0261,The customer buy a coffee.,El cliente compra un café.,generated_template
+P0262,The teacher have a reservation.,El profesor tiene una reserva.,generated_template
+P0263,The driver buy some help.,El conductor compra algo de ayuda.,generated_template
+P0264,We want a table.,Nosotros queremos una mesa.,generated_template
+P0265,My sister buy a receipt.,Mi hermana compra un recibo.,generated_template
+P0266,The teacher have a map.,El profesor tiene un mapa.,generated_template
+P0267,The teacher have a room.,El profesor tiene una habitación.,generated_template
+P0268,I want a newspaper.,Yo quiero un periódico.,generated_template
+P0269,My sister see an umbrella.,Mi hermana ve un paraguas.,generated_template
+P0270,The student see a room.,El estudiante ve una habitación.,generated_template
+P0271,My sister need a computer.,Mi hermana necesita una computadora.,generated_template
+P0272,My brother like an umbrella.,Mi hermano prefiere un paraguas.,generated_template
+P0273,The customer need a map.,El cliente necesita un mapa.,generated_template
+P0274,The student buy a newspaper.,El estudiante compra un periódico.,generated_template
+P0275,My brother want a chair.,Mi hermano quiere una silla.,generated_template
+P0276,The student buy the address.,El estudiante compra la dirección.,generated_template
+P0277,The driver have the address.,El conductor tiene la dirección.,generated_template
+P0278,The teacher have a table.,El profesor tiene una mesa.,generated_template
+P0279,We buy a book.,Nosotros compramos un libro.,generated_template
+P0280,I want the address.,Yo quiero la dirección.,generated_template
+P0281,They buy a pen.,Ellos compran un bolígrafo.,generated_template
+P0282,The customer have a book.,El cliente tiene un libro.,generated_template
+P0283,We like the address.,Nosotros preferimos la dirección.,generated_template
+P0284,You want a newspaper.,Tú quieres un periódico.,generated_template
+P0285,The student buy a sandwich.,El estudiante compra un sándwich.,generated_template
+P0286,You like a book.,Tú prefieres un libro.,generated_template
+P0287,We see a phone.,Nosotros vemos un teléfono.,generated_template
+P0288,The teacher want a computer.,El profesor quiere una computadora.,generated_template
+P0289,They buy a sandwich.,Ellos compran un sándwich.,generated_template
+P0290,They like a computer.,Ellos prefieren una computadora.,generated_template
+P0291,We need a reservation.,Nosotros necesitamos una reserva.,generated_template
+P0292,My sister buy a bag.,Mi hermana compra una bolsa.,generated_template
+P0293,The teacher need an umbrella.,El profesor necesita un paraguas.,generated_template
+P0294,We buy the address.,Nosotros compramos la dirección.,generated_template
+P0295,You need a chair.,Tú necesitas una silla.,generated_template
+P0296,They see a pen.,Ellos ven un bolígrafo.,generated_template
+P0297,I have a coffee.,Yo tengo un café.,generated_template
+P0298,The customer like a bag.,El cliente prefiere una bolsa.,generated_template
+P0299,The driver have a book.,El conductor tiene un libro.,generated_template
+P0300,The driver see some help.,El conductor ve algo de ayuda.,generated_template
+P0301,They like a map.,Ellos prefieren un mapa.,generated_template
+P0302,The customer like a book.,El cliente prefiere un libro.,generated_template
+P0303,The bus is late.,El autobús llega tarde.,handwritten_extra
+P0304,You have a book.,Tú tienes un libro.,generated_template
+P0305,We have a book.,Nosotros tenemos un libro.,generated_template
+P0306,My sister have a sandwich.,Mi hermana tiene un sándwich.,generated_template
+P0307,The customer buy a book.,El cliente compra un libro.,generated_template
+P0308,The student want a room.,El estudiante quiere una habitación.,generated_template
+P0309,My sister want a map.,Mi hermana quiere un mapa.,generated_template
+P0310,Where is the bathroom?,¿Dónde está el baño?,handwritten_extra
+P0311,My sister have water.,Mi hermana tiene agua.,generated_template
+P0312,The customer see a book.,El cliente ve un libro.,generated_template
+P0313,My sister have a room.,Mi hermana tiene una habitación.,generated_template
+P0314,The student like a table.,El estudiante prefiere una mesa.,generated_template
+P0315,My sister see a taxi.,Mi hermana ve un taxi.,generated_template
+P0316,My brother buy a coffee.,Mi hermano compra un café.,generated_template
+P0317,The driver have an umbrella.,El conductor tiene un paraguas.,generated_template
+P0318,They need some help.,Ellos necesitan algo de ayuda.,generated_template
+P0319,The teacher have a receipt.,El profesor tiene un recibo.,generated_template
+P0320,You see a reservation.,Tú ves una reserva.,generated_template
+P0321,You need a coffee.,Tú necesitas un café.,generated_template
+P0322,We need a map.,Nosotros necesitamos un mapa.,generated_template
+P0323,They want water.,Ellos quieren agua.,generated_template
+P0324,The teacher buy a map.,El profesor compra un mapa.,generated_template
+P0325,You need a bag.,Tú necesitas una bolsa.,generated_template
+P0326,The driver see a ticket.,El conductor ve un boleto.,generated_template
+P0327,We like a pen.,Nosotros preferimos un bolígrafo.,generated_template
+P0328,We buy a pen.,Nosotros compramos un bolígrafo.,generated_template
+P0329,They want the address.,Ellos quieren la dirección.,generated_template
+P0330,I have a table.,Yo tengo una mesa.,generated_template
+P0331,We buy a receipt.,Nosotros compramos un recibo.,generated_template
+P0332,My sister buy water.,Mi hermana compra agua.,generated_template
+P0333,We need an umbrella.,Nosotros necesitamos un paraguas.,generated_template
+P0334,The student have a ticket.,El estudiante tiene un boleto.,generated_template
+P0335,The customer buy some help.,El cliente compra algo de ayuda.,generated_template
+P0336,I have an umbrella.,Yo tengo un paraguas.,generated_template
+P0337,The student need a phone.,El estudiante necesita un teléfono.,generated_template
+P0338,The driver want a table.,El conductor quiere una mesa.,generated_template
+P0339,The driver have a chair.,El conductor tiene una silla.,generated_template
+P0340,My sister have a reservation.,Mi hermana tiene una reserva.,generated_template
+P0341,The library is open.,La biblioteca está abierta.,handwritten_extra
+P0342,You have a sandwich.,Tú tienes un sándwich.,generated_template
+P0343,We have some help.,Nosotros tenemos algo de ayuda.,generated_template
+P0344,The teacher need a taxi.,El profesor necesita un taxi.,generated_template
+P0345,My sister have a phone.,Mi hermana tiene un teléfono.,generated_template
+P0346,We like some help.,Nosotros preferimos algo de ayuda.,generated_template
+P0347,The customer have a map.,El cliente tiene un mapa.,generated_template
+P0348,The teacher buy a phone.,El profesor compra un teléfono.,generated_template
+P0349,We buy a phone.,Nosotros compramos un teléfono.,generated_template
+P0350,The teacher see water.,El profesor ve agua.,generated_template
+P0351,We like a map.,Nosotros preferimos un mapa.,generated_template
+P0352,My brother have a receipt.,Mi hermano tiene un recibo.,generated_template
+P0353,They like a reservation.,Ellos prefieren una reserva.,generated_template
+P0354,The driver buy a chair.,El conductor compra una silla.,generated_template
+P0355,They buy a book.,Ellos compran un libro.,generated_template
+P0356,We have a bag.,Nosotros tenemos una bolsa.,generated_template
+P0357,My brother buy a room.,Mi hermano compra una habitación.,generated_template
+P0358,The teacher see a room.,El profesor ve una habitación.,generated_template
+P0359,My sister have the address.,Mi hermana tiene la dirección.,generated_template
+P0360,The teacher need water.,El profesor necesita agua.,generated_template
+P0361,The student have a chair.,El estudiante tiene una silla.,generated_template
+P0362,My sister like a sandwich.,Mi hermana prefiere un sándwich.,generated_template
+P0363,The driver need a taxi.,El conductor necesita un taxi.,generated_template
+P0364,The driver have a computer.,El conductor tiene una computadora.,generated_template
+P0365,The teacher see a taxi.,El profesor ve un taxi.,generated_template
+P0366,The student buy a phone.,El estudiante compra un teléfono.,generated_template
+P0367,You want a sandwich.,Tú quieres un sándwich.,generated_template
+P0368,They want a pen.,Ellos quieren un bolígrafo.,generated_template
+P0369,I need a receipt.,Yo necesito un recibo.,generated_template
+P0370,They need a table.,Ellos necesitan una mesa.,generated_template
+P0371,The teacher need a coffee.,El profesor necesita un café.,generated_template
+P0372,My brother want a computer.,Mi hermano quiere una computadora.,generated_template
+P0373,They buy a receipt.,Ellos compran un recibo.,generated_template
+P0374,The driver have a room.,El conductor tiene una habitación.,generated_template
+P0375,They have a map.,Ellos tienen un mapa.,generated_template
+P0376,My brother like some help.,Mi hermano prefiere algo de ayuda.,generated_template
+P0377,The teacher need some help.,El profesor necesita algo de ayuda.,generated_template
+P0378,The driver have a ticket.,El conductor tiene un boleto.,generated_template
+P0379,We see a taxi.,Nosotros vemos un taxi.,generated_template
+P0380,We buy a sandwich.,Nosotros compramos un sándwich.,generated_template
+P0381,You have a computer.,Tú tienes una computadora.,generated_template
+P0382,My brother buy a bag.,Mi hermano compra una bolsa.,generated_template
+P0383,The driver buy a sandwich.,El conductor compra un sándwich.,generated_template
+P0384,The customer buy a map.,El cliente compra un mapa.,generated_template
+P0385,My brother have an umbrella.,Mi hermano tiene un paraguas.,generated_template
+P0386,You want a book.,Tú quieres un libro.,generated_template
+P0387,We have water.,Nosotros tenemos agua.,generated_template
+P0388,My brother need a pen.,Mi hermano necesita un bolígrafo.,generated_template
+P0389,My sister want a reservation.,Mi hermana quiere una reserva.,generated_template
+P0390,The customer need a table.,El cliente necesita una mesa.,generated_template
+P0391,The student buy a table.,El estudiante compra una mesa.,generated_template
+P0392,I have a sandwich.,Yo tengo un sándwich.,generated_template
+P0393,They need a pen.,Ellos necesitan un bolígrafo.,generated_template
+P0394,My sister like a ticket.,Mi hermana prefiere un boleto.,generated_template
+P0395,The teacher like a sandwich.,El profesor prefiere un sándwich.,generated_template
+P0396,The student like a map.,El estudiante prefiere un mapa.,generated_template
+P0397,My sister buy some help.,Mi hermana compra algo de ayuda.,generated_template
+P0398,The teacher need a pen.,El profesor necesita un bolígrafo.,generated_template
+P0399,The driver have water.,El conductor tiene agua.,generated_template
+P0400,The student buy a reservation.,El estudiante compra una reserva.,generated_template
+P0401,We see a coffee.,Nosotros vemos un café.,generated_template
+P0402,We want a taxi.,Nosotros queremos un taxi.,generated_template
+P0403,The student have a map.,El estudiante tiene un mapa.,generated_template
+P0404,The customer buy the address.,El cliente compra la dirección.,generated_template
+P0405,The driver want a receipt.,El conductor quiere un recibo.,generated_template
+P0406,The customer buy a room.,El cliente compra una habitación.,generated_template
+P0407,The student see a sandwich.,El estudiante ve un sándwich.,generated_template
+P0408,My brother see a computer.,Mi hermano ve una computadora.,generated_template
+P0409,They buy a table.,Ellos compran una mesa.,generated_template
+P0410,My sister buy a pen.,Mi hermana compra un bolígrafo.,generated_template
+P0411,I need a taxi.,Yo necesito un taxi.,generated_template
+P0412,The driver see a sandwich.,El conductor ve un sándwich.,generated_template
+P0413,The driver buy a room.,El conductor compra una habitación.,generated_template
+P0414,The student need a coffee.,El estudiante necesita un café.,generated_template
+P0415,My brother see a bag.,Mi hermano ve una bolsa.,generated_template
+P0416,The driver want a pen.,El conductor quiere un bolígrafo.,generated_template
+P0417,You like a room.,Tú prefieres una habitación.,generated_template
+P0418,The customer have a ticket.,El cliente tiene un boleto.,generated_template
+P0419,The student have a pen.,El estudiante tiene un bolígrafo.,generated_template
+P0420,My sister like a coffee.,Mi hermana prefiere un café.,generated_template
+P0421,My sister see the address.,Mi hermana ve la dirección.,generated_template
+P0422,I want a map.,Yo quiero un mapa.,generated_template
+P0423,The driver see a computer.,El conductor ve una computadora.,generated_template
+P0424,The customer see a taxi.,El cliente ve un taxi.,generated_template
+P0425,My sister buy a map.,Mi hermana compra un mapa.,generated_template
+P0426,The driver have a newspaper.,El conductor tiene un periódico.,generated_template
+P0427,My brother buy a computer.,Mi hermano compra una computadora.,generated_template
+P0428,They like water.,Ellos prefieren agua.,generated_template
+P0429,The teacher like a room.,El profesor prefiere una habitación.,generated_template
+P0430,The teacher have a computer.,El profesor tiene una computadora.,generated_template
+P0431,You have an umbrella.,Tú tienes un paraguas.,generated_template
+P0432,I have a ticket.,Yo tengo un boleto.,generated_template
+P0433,You need a computer.,Tú necesitas una computadora.,generated_template
+P0434,My sister want a ticket.,Mi hermana quiere un boleto.,generated_template
+P0435,The student like a taxi.,El estudiante prefiere un taxi.,generated_template
+P0436,We need some help.,Nosotros necesitamos algo de ayuda.,generated_template
+P0437,The student see a map.,El estudiante ve un mapa.,generated_template
+P0438,Thank you very much.,Muchas gracias.,handwritten_extra
+P0439,The student see a newspaper.,El estudiante ve un periódico.,generated_template
+P0440,They like a table.,Ellos prefieren una mesa.,generated_template
+P0441,The driver buy a reservation.,El conductor compra una reserva.,generated_template
+P0442,The driver have a receipt.,El conductor tiene un recibo.,generated_template
+P0443,The teacher need a map.,El profesor necesita un mapa.,generated_template
+P0444,We have a pen.,Nosotros tenemos un bolígrafo.,generated_template
+P0445,They buy the address.,Ellos compran la dirección.,generated_template
+P0446,The driver see a pen.,El conductor ve un bolígrafo.,generated_template
+P0447,I am happy.,Estoy feliz.,handwritten_extra
+P0448,They see a book.,Ellos ven un libro.,generated_template
+P0449,We see a reservation.,Nosotros vemos una reserva.,generated_template
+P0450,I buy a taxi.,Yo compro un taxi.,generated_template
+P0451,The student buy an umbrella.,El estudiante compra un paraguas.,generated_template
+P0452,The driver want some help.,El conductor quiere algo de ayuda.,generated_template
+P0453,You need a receipt.,Tú necesitas un recibo.,generated_template
+P0454,They buy a room.,Ellos compran una habitación.,generated_template
+P0455,You buy a coffee.,Tú compras un café.,generated_template
+P0456,The teacher buy a room.,El profesor compra una habitación.,generated_template
+P0457,My sister want a chair.,Mi hermana quiere una silla.,generated_template
+P0458,The teacher buy a bag.,El profesor compra una bolsa.,generated_template
+P0459,We need a coffee.,Nosotros necesitamos un café.,generated_template
+P0460,The driver want water.,El conductor quiere agua.,generated_template
+P0461,You like a coffee.,Tú prefieres un café.,generated_template
+P0462,We like a taxi.,Nosotros preferimos un taxi.,generated_template
+P0463,The customer buy a chair.,El cliente compra una silla.,generated_template
+P0464,I like a room.,Yo prefiero una habitación.,generated_template
+P0465,My brother buy some help.,Mi hermano compra algo de ayuda.,generated_template
+P0466,The teacher see a coffee.,El profesor ve un café.,generated_template
+P0467,My sister buy a newspaper.,Mi hermana compra un periódico.,generated_template
+P0468,We want an umbrella.,Nosotros queremos un paraguas.,generated_template
+P0469,The student like water.,El estudiante prefiere agua.,generated_template
+P0470,I need a book.,Yo necesito un libro.,generated_template
+P0471,The driver need a phone.,El conductor necesita un teléfono.,generated_template
+P0472,They like some help.,Ellos prefieren algo de ayuda.,generated_template
+P0473,The teacher buy the address.,El profesor compra la dirección.,generated_template
+P0474,My brother have a chair.,Mi hermano tiene una silla.,generated_template
+P0475,My brother have a coffee.,Mi hermano tiene un café.,generated_template
+P0476,The teacher buy a ticket.,El profesor compra un boleto.,generated_template
+P0477,My brother want a reservation.,Mi hermano quiere una reserva.,generated_template
+P0478,You have water.,Tú tienes agua.,generated_template
+P0479,The driver like an umbrella.,El conductor prefiere un paraguas.,generated_template
+P0480,I need a sandwich.,Yo necesito un sándwich.,generated_template
+P0481,I buy a map.,Yo compro un mapa.,generated_template
+P0482,They see a map.,Ellos ven un mapa.,generated_template
+P0483,My sister see a chair.,Mi hermana ve una silla.,generated_template
+P0484,My sister want a coffee.,Mi hermana quiere un café.,generated_template
+P0485,The teacher see a map.,El profesor ve un mapa.,generated_template
+P0486,They have a phone.,Ellos tienen un teléfono.,generated_template
+P0487,The driver buy an umbrella.,El conductor compra un paraguas.,generated_template
+P0488,I need a coffee.,Yo necesito un café.,generated_template
+P0489,The student like the address.,El estudiante prefiere la dirección.,generated_template
+P0490,We want a chair.,Nosotros queremos una silla.,generated_template
+P0491,My brother need a ticket.,Mi hermano necesita un boleto.,generated_template
+P0492,My brother want a receipt.,Mi hermano quiere un recibo.,generated_template
+P0493,The customer like a taxi.,El cliente prefiere un taxi.,generated_template
+P0494,The driver want a room.,El conductor quiere una habitación.,generated_template
+P0495,They see a room.,Ellos ven una habitación.,generated_template
+P0496,You want a bag.,Tú quieres una bolsa.,generated_template
+P0497,Good evening.,Buenas noches.,handwritten_extra
+P0498,You need the address.,Tú necesitas la dirección.,generated_template
+P0499,You buy a chair.,Tú compras una silla.,generated_template
+P0500,The student want a bag.,El estudiante quiere una bolsa.,generated_template
+P0501,The driver have a map.,El conductor tiene un mapa.,generated_template
+P0502,You like a receipt.,Tú prefieres un recibo.,generated_template
+P0503,My sister need a bag.,Mi hermana necesita una bolsa.,generated_template
+P0504,We see a chair.,Nosotros vemos una silla.,generated_template
+P0505,My sister buy a taxi.,Mi hermana compra un taxi.,generated_template
+P0506,The customer buy an umbrella.,El cliente compra un paraguas.,generated_template
+P0507,I buy an umbrella.,Yo compro un paraguas.,generated_template
+P0508,I need a computer.,Yo necesito una computadora.,generated_template
+P0509,The teacher want a bag.,El profesor quiere una bolsa.,generated_template
+P0510,They like a coffee.,Ellos prefieren un café.,generated_template
+P0511,I buy a book.,Yo compro un libro.,generated_template
+P0512,The customer see a receipt.,El cliente ve un recibo.,generated_template
+P0513,They want a book.,Ellos quieren un libro.,generated_template
+P0514,You have a taxi.,Tú tienes un taxi.,generated_template
+P0515,You need a room.,Tú necesitas una habitación.,generated_template
+P0516,The customer have a sandwich.,El cliente tiene un sándwich.,generated_template
+P0517,Where is my bag?,¿Dónde está mi bolsa?,handwritten_extra
+P0518,My brother need a book.,Mi hermano necesita un libro.,generated_template
+P0519,We have a room.,Nosotros tenemos una habitación.,generated_template
+P0520,The driver see a map.,El conductor ve un mapa.,generated_template
+P0521,They want a sandwich.,Ellos quieren un sándwich.,generated_template
+P0522,We buy a room.,Nosotros compramos una habitación.,generated_template
+P0523,You like a phone.,Tú prefieres un teléfono.,generated_template
+P0524,The driver like a sandwich.,El conductor prefiere un sándwich.,generated_template
+P0525,The teacher see some help.,El profesor ve algo de ayuda.,generated_template
+P0526,The driver want a phone.,El conductor quiere un teléfono.,generated_template
+P0527,We have a phone.,Nosotros tenemos un teléfono.,generated_template
+P0528,The teacher see a chair.,El profesor ve una silla.,generated_template
+P0529,You see a newspaper.,Tú ves un periódico.,generated_template
+P0530,My brother buy a map.,Mi hermano compra un mapa.,generated_template
+P0531,My sister want a receipt.,Mi hermana quiere un recibo.,generated_template
+P0532,They need water.,Ellos necesitan agua.,generated_template
+P0533,The customer have a bag.,El cliente tiene una bolsa.,generated_template
+P0534,The teacher like a computer.,El profesor prefiere una computadora.,generated_template
+P0535,The customer have a chair.,El cliente tiene una silla.,generated_template
+P0536,You like a sandwich.,Tú prefieres un sándwich.,generated_template
+P0537,My sister like an umbrella.,Mi hermana prefiere un paraguas.,generated_template
+P0538,The student want a taxi.,El estudiante quiere un taxi.,generated_template
+P0539,They need an umbrella.,Ellos necesitan un paraguas.,generated_template
+P0540,I see a computer.,Yo veo una computadora.,generated_template
+P0541,The customer have a table.,El cliente tiene una mesa.,generated_template
+P0542,My brother buy a reservation.,Mi hermano compra una reserva.,generated_template
+P0543,I have a taxi.,Yo tengo un taxi.,generated_template
+P0544,The student need a receipt.,El estudiante necesita un recibo.,generated_template
+P0545,The customer like a reservation.,El cliente prefiere una reserva.,generated_template
+P0546,I buy a pen.,Yo compro un bolígrafo.,generated_template
+P0547,You like a newspaper.,Tú prefieres un periódico.,generated_template
+P0548,You want some help.,Tú quieres algo de ayuda.,generated_template
+P0549,The customer buy a newspaper.,El cliente compra un periódico.,generated_template
+P0550,You see a map.,Tú ves un mapa.,generated_template
+P0551,The customer see some help.,El cliente ve algo de ayuda.,generated_template
+P0552,We want a reservation.,Nosotros queremos una reserva.,generated_template
+P0553,You buy a phone.,Tú compras un teléfono.,generated_template
+P0554,They see a chair.,Ellos ven una silla.,generated_template
+P0555,The teacher like a ticket.,El profesor prefiere un boleto.,generated_template
+P0556,The driver like a coffee.,El conductor prefiere un café.,generated_template
+P0557,The student see some help.,El estudiante ve algo de ayuda.,generated_template
+P0558,I buy a coffee.,Yo compro un café.,generated_template
+P0559,They want a room.,Ellos quieren una habitación.,generated_template
+P0560,My brother like a bag.,Mi hermano prefiere una bolsa.,generated_template
+P0561,The student need the address.,El estudiante necesita la dirección.,generated_template
+P0562,The teacher need a chair.,El profesor necesita una silla.,generated_template
+P0563,They want a ticket.,Ellos quieren un boleto.,generated_template
+P0564,The customer buy water.,El cliente compra agua.,generated_template
+P0565,I want a phone.,Yo quiero un teléfono.,generated_template
+P0566,My brother see a phone.,Mi hermano ve un teléfono.,generated_template
+P0567,The teacher see a phone.,El profesor ve un teléfono.,generated_template
+P0568,I buy a chair.,Yo compro una silla.,generated_template
+P0569,The customer like a newspaper.,El cliente prefiere un periódico.,generated_template
+P0570,The student need a computer.,El estudiante necesita una computadora.,generated_template
+P0571,I need a map.,Yo necesito un mapa.,generated_template
+P0572,The student see a pen.,El estudiante ve un bolígrafo.,generated_template
+P0573,You want a phone.,Tú quieres un teléfono.,generated_template
+P0574,I need a doctor.,Necesito un médico.,handwritten_extra
+P0575,They want a newspaper.,Ellos quieren un periódico.,generated_template
+P0576,The teacher like a pen.,El profesor prefiere un bolígrafo.,generated_template
+P0577,You have a ticket.,Tú tienes un boleto.,generated_template
+P0578,I have a newspaper.,Yo tengo un periódico.,generated_template
+P0579,The teacher need a book.,El profesor necesita un libro.,generated_template
+P0580,My sister want water.,Mi hermana quiere agua.,generated_template
+P0581,The teacher want a phone.,El profesor quiere un teléfono.,generated_template
+P0582,They want a coffee.,Ellos quieren un café.,generated_template
+P0583,The driver like a map.,El conductor prefiere un mapa.,generated_template
+P0584,You have a map.,Tú tienes un mapa.,generated_template
+P0585,They buy a coffee.,Ellos compran un café.,generated_template
+P0586,The driver want a reservation.,El conductor quiere una reserva.,generated_template
+P0587,They want a chair.,Ellos quieren una silla.,generated_template
+P0588,The customer have a coffee.,El cliente tiene un café.,generated_template
+P0589,The customer see an umbrella.,El cliente ve un paraguas.,generated_template
+P0590,The driver need a ticket.,El conductor necesita un boleto.,generated_template
+P0591,I like a receipt.,Yo prefiero un recibo.,generated_template
+P0592,We like a receipt.,Nosotros preferimos un recibo.,generated_template
+P0593,The food is delicious.,La comida está deliciosa.,handwritten_extra
+P0594,The driver buy a ticket.,El conductor compra un boleto.,generated_template
+P0595,The teacher need a receipt.,El profesor necesita un recibo.,generated_template
+P0596,We like a reservation.,Nosotros preferimos una reserva.,generated_template
+P0597,The driver need a bag.,El conductor necesita una bolsa.,generated_template
+P0598,I want a ticket.,Yo quiero un boleto.,generated_template
+P0599,You like a reservation.,Tú prefieres una reserva.,generated_template
+P0600,I need a room.,Yo necesito una habitación.,generated_template
+P0601,You need a map.,Tú necesitas un mapa.,generated_template
+P0602,The customer have some help.,El cliente tiene algo de ayuda.,generated_template
+P0603,They buy a phone.,Ellos compran un teléfono.,generated_template
+P0604,My sister see a newspaper.,Mi hermana ve un periódico.,generated_template
+P0605,We want a bag.,Nosotros queremos una bolsa.,generated_template
+P0606,The student like a newspaper.,El estudiante prefiere un periódico.,generated_template
+P0607,The teacher like a phone.,El profesor prefiere un teléfono.,generated_template
+P0608,We need a table.,Nosotros necesitamos una mesa.,generated_template
+P0609,My sister have a newspaper.,Mi hermana tiene un periódico.,generated_template
+P0610,You see some help.,Tú ves algo de ayuda.,generated_template
+P0611,The teacher like a map.,El profesor prefiere un mapa.,generated_template
+P0612,The teacher need a sandwich.,El profesor necesita un sándwich.,generated_template
+P0613,I buy a room.,Yo compro una habitación.,generated_template
+P0614,You see a chair.,Tú ves una silla.,generated_template
+P0615,My sister see a sandwich.,Mi hermana ve un sándwich.,generated_template
+P0616,My brother buy an umbrella.,Mi hermano compra un paraguas.,generated_template
+P0617,The student see a taxi.,El estudiante ve un taxi.,generated_template
+P0618,The driver need a book.,El conductor necesita un libro.,generated_template
+P0619,They have water.,Ellos tienen agua.,generated_template
+P0620,The teacher buy a table.,El profesor compra una mesa.,generated_template
+P0621,You like the address.,Tú prefieres la dirección.,generated_template
+P0622,My sister want a phone.,Mi hermana quiere un teléfono.,generated_template
+P0623,My brother buy a taxi.,Mi hermano compra un taxi.,generated_template
+P0624,My brother see a coffee.,Mi hermano ve un café.,generated_template
+P0625,My sister have a bag.,Mi hermana tiene una bolsa.,generated_template
+P0626,They want an umbrella.,Ellos quieren un paraguas.,generated_template
+P0627,I like some help.,Yo prefiero algo de ayuda.,generated_template
+P0628,I see a chair.,Yo veo una silla.,generated_template
+P0629,You want a pen.,Tú quieres un bolígrafo.,generated_template
+P0630,They need a book.,Ellos necesitan un libro.,generated_template
+P0631,My brother need some help.,Mi hermano necesita algo de ayuda.,generated_template
+P0632,My sister need a newspaper.,Mi hermana necesita un periódico.,generated_template
+P0633,We have the address.,Nosotros tenemos la dirección.,generated_template
+P0634,The teacher need a room.,El profesor necesita una habitación.,generated_template
+P0635,My brother need water.,Mi hermano necesita agua.,generated_template
+P0636,The teacher have some help.,El profesor tiene algo de ayuda.,generated_template
+P0637,My brother want a phone.,Mi hermano quiere un teléfono.,generated_template
+P0638,My sister buy a room.,Mi hermana compra una habitación.,generated_template
+P0639,The customer want a map.,El cliente quiere un mapa.,generated_template
+P0640,My sister have a taxi.,Mi hermana tiene un taxi.,generated_template
+P0641,They have a room.,Ellos tienen una habitación.,generated_template
+P0642,We need a computer.,Nosotros necesitamos una computadora.,generated_template
+P0643,The teacher buy a newspaper.,El profesor compra un periódico.,generated_template
+P0644,They have a computer.,Ellos tienen una computadora.,generated_template
+P0645,The customer want a computer.,El cliente quiere una computadora.,generated_template
+P0646,My brother see a taxi.,Mi hermano ve un taxi.,generated_template
+P0647,The teacher have a phone.,El profesor tiene un teléfono.,generated_template
+P0648,I see a map.,Yo veo un mapa.,generated_template
+P0649,They need a coffee.,Ellos necesitan un café.,generated_template
+P0650,The driver have a taxi.,El conductor tiene un taxi.,generated_template
+P0651,The driver have a pen.,El conductor tiene un bolígrafo.,generated_template
+P0652,My sister like a newspaper.,Mi hermana prefiere un periódico.,generated_template
+P0653,We have a reservation.,Nosotros tenemos una reserva.,generated_template
+P0654,We need a bag.,Nosotros necesitamos una bolsa.,generated_template
+P0655,They see a taxi.,Ellos ven un taxi.,generated_template
+P0656,The teacher have a sandwich.,El profesor tiene un sándwich.,generated_template
+P0657,The teacher need a table.,El profesor necesita una mesa.,generated_template
+P0658,My brother see a map.,Mi hermano ve un mapa.,generated_template
+P0659,The student like a coffee.,El estudiante prefiere un café.,generated_template
+P0660,We buy some help.,Nosotros compramos algo de ayuda.,generated_template
+P0661,The student have a book.,El estudiante tiene un libro.,generated_template
+P0662,The teacher like a table.,El profesor prefiere una mesa.,generated_template
+P0663,We have a map.,Nosotros tenemos un mapa.,generated_template
+P0664,We like a sandwich.,Nosotros preferimos un sándwich.,generated_template
+P0665,They like the address.,Ellos prefieren la dirección.,generated_template
+P0666,We buy an umbrella.,Nosotros compramos un paraguas.,generated_template
+P0667,They have a bag.,Ellos tienen una bolsa.,generated_template
+P0668,My sister have a pen.,Mi hermana tiene un bolígrafo.,generated_template
+P0669,They have a pen.,Ellos tienen un bolígrafo.,generated_template
+P0670,My sister like a taxi.,Mi hermana prefiere un taxi.,generated_template
+P0671,I need a newspaper.,Yo necesito un periódico.,generated_template
+P0672,You want the address.,Tú quieres la dirección.,generated_template
+P0673,They like a bag.,Ellos prefieren una bolsa.,generated_template
+P0674,The driver buy a table.,El conductor compra una mesa.,generated_template
+P0675,The driver need a room.,El conductor necesita una habitación.,generated_template
+P0676,You need a taxi.,Tú necesitas un taxi.,generated_template
+P0677,The student have a newspaper.,El estudiante tiene un periódico.,generated_template
+P0678,My sister need the address.,Mi hermana necesita la dirección.,generated_template
+P0679,The customer have a room.,El cliente tiene una habitación.,generated_template
+P0680,The teacher want a ticket.,El profesor quiere un boleto.,generated_template
+P0681,The teacher buy an umbrella.,El profesor compra un paraguas.,generated_template
+P0682,My brother like a room.,Mi hermano prefiere una habitación.,generated_template
+P0683,The student want a newspaper.,El estudiante quiere un periódico.,generated_template
+P0684,You want a receipt.,Tú quieres un recibo.,generated_template
+P0685,My brother have a map.,Mi hermano tiene un mapa.,generated_template
+P0686,The teacher want a newspaper.,El profesor quiere un periódico.,generated_template
+P0687,My sister need water.,Mi hermana necesita agua.,generated_template
+P0688,My sister need a room.,Mi hermana necesita una habitación.,generated_template
+P0689,They have a receipt.,Ellos tienen un recibo.,generated_template
+P0690,The driver buy a taxi.,El conductor compra un taxi.,generated_template
+P0691,The student need a pen.,El estudiante necesita un bolígrafo.,generated_template
+P0692,The driver need a table.,El conductor necesita una mesa.,generated_template
+P0693,You want a table.,Tú quieres una mesa.,generated_template
+P0694,I want a sandwich.,Yo quiero un sándwich.,generated_template
+P0695,The teacher want a reservation.,El profesor quiere una reserva.,generated_template
+P0696,We need a ticket.,Nosotros necesitamos un boleto.,generated_template
+P0697,The student buy a room.,El estudiante compra una habitación.,generated_template
+P0698,The teacher like water.,El profesor prefiere agua.,generated_template
+P0699,I see a book.,Yo veo un libro.,generated_template
+P0700,The customer see a pen.,El cliente ve un bolígrafo.,generated_template
+P0701,I see a pen.,Yo veo un bolígrafo.,generated_template
+P0702,You like an umbrella.,Tú prefieres un paraguas.,generated_template
+P0703,They have some help.,Ellos tienen algo de ayuda.,generated_template
+P0704,I see a receipt.,Yo veo un recibo.,generated_template
+P0705,The student buy some help.,El estudiante compra algo de ayuda.,generated_template
+P0706,The student want some help.,El estudiante quiere algo de ayuda.,generated_template
+P0707,You like a bag.,Tú prefieres una bolsa.,generated_template
+P0708,My sister buy a phone.,Mi hermana compra un teléfono.,generated_template
+P0709,We need a receipt.,Nosotros necesitamos un recibo.,generated_template
+P0710,We buy a bag.,Nosotros compramos una bolsa.,generated_template
+P0711,They have a reservation.,Ellos tienen una reserva.,generated_template
+P0712,I want a room.,Yo quiero una habitación.,generated_template
+P0713,I see a taxi.,Yo veo un taxi.,generated_template
+P0714,They see a coffee.,Ellos ven un café.,generated_template
+P0715,The student see a receipt.,El estudiante ve un recibo.,generated_template
+P0716,They need a computer.,Ellos necesitan una computadora.,generated_template
+P0717,My sister like a book.,Mi hermana prefiere un libro.,generated_template
+P0718,They buy a chair.,Ellos compran una silla.,generated_template
+P0719,The driver buy the address.,El conductor compra la dirección.,generated_template
+P0720,I need the address.,Yo necesito la dirección.,generated_template
+P0721,The customer have water.,El cliente tiene agua.,generated_template
+P0722,The student have an umbrella.,El estudiante tiene un paraguas.,generated_template
+P0723,The driver want a sandwich.,El conductor quiere un sándwich.,generated_template
+P0724,The student want a table.,El estudiante quiere una mesa.,generated_template
+P0725,My brother have a room.,Mi hermano tiene una habitación.,generated_template
+P0726,They see a ticket.,Ellos ven un boleto.,generated_template
+P0727,The customer want some help.,El cliente quiere algo de ayuda.,generated_template
+P0728,The student need an umbrella.,El estudiante necesita un paraguas.,generated_template
+P0729,You want a reservation.,Tú quieres una reserva.,generated_template
+P0730,The student like a phone.,El estudiante prefiere un teléfono.,generated_template
+P0731,The student need a room.,El estudiante necesita una habitación.,generated_template
+P0732,The teacher see a newspaper.,El profesor ve un periódico.,generated_template
+P0733,You see an umbrella.,Tú ves un paraguas.,generated_template
+P0734,The driver want a computer.,El conductor quiere una computadora.,generated_template
+P0735,We have a chair.,Nosotros tenemos una silla.,generated_template
+P0736,You want a coffee.,Tú quieres un café.,generated_template
+P0737,They have a coffee.,Ellos tienen un café.,generated_template
+P0738,We want a newspaper.,Nosotros queremos un periódico.,generated_template
+P0739,My sister see a receipt.,Mi hermana ve un recibo.,generated_template
+P0740,We like a chair.,Nosotros preferimos una silla.,generated_template
+P0741,You see a sandwich.,Tú ves un sándwich.,generated_template
+P0742,The customer see a reservation.,El cliente ve una reserva.,generated_template
+P0743,My sister like some help.,Mi hermana prefiere algo de ayuda.,generated_template
+P0744,They need a chair.,Ellos necesitan una silla.,generated_template
+P0745,You like a taxi.,Tú prefieres un taxi.,generated_template
+P0746,My sister buy a sandwich.,Mi hermana compra un sándwich.,generated_template
+P0747,You see a computer.,Tú ves una computadora.,generated_template
+P0748,I see some help.,Yo veo algo de ayuda.,generated_template
+P0749,I want an umbrella.,Yo quiero un paraguas.,generated_template
+P0750,My sister need a receipt.,Mi hermana necesita un recibo.,generated_template
+P0751,You want a room.,Tú quieres una habitación.,generated_template
+P0752,The customer see the address.,El cliente ve la dirección.,generated_template
+P0753,My sister want a sandwich.,Mi hermana quiere un sándwich.,generated_template
+P0754,The driver want a chair.,El conductor quiere una silla.,generated_template
+P0755,They want a table.,Ellos quieren una mesa.,generated_template
+P0756,You like a map.,Tú prefieres un mapa.,generated_template
+P0757,I have a computer.,Yo tengo una computadora.,generated_template
+P0758,I see a phone.,Yo veo un teléfono.,generated_template
+P0759,My brother have water.,Mi hermano tiene agua.,generated_template
+P0760,The student want a coffee.,El estudiante quiere un café.,generated_template
+P0761,The teacher buy some help.,El profesor compra algo de ayuda.,generated_template
+P0762,The student have a coffee.,El estudiante tiene un café.,generated_template
+P0763,The driver like a receipt.,El conductor prefiere un recibo.,generated_template
+P0764,We buy a map.,Nosotros compramos un mapa.,generated_template
+P0765,The customer need a newspaper.,El cliente necesita un periódico.,generated_template
+P0766,They like a book.,Ellos prefieren un libro.,generated_template
+P0767,I like an umbrella.,Yo prefiero un paraguas.,generated_template
+P0768,My brother want an umbrella.,Mi hermano quiere un paraguas.,generated_template
+P0769,They need a newspaper.,Ellos necesitan un periódico.,generated_template
+P0770,We have a receipt.,Nosotros tenemos un recibo.,generated_template
+P0771,They need a taxi.,Ellos necesitan un taxi.,generated_template
+P0772,The teacher have the address.,El profesor tiene la dirección.,generated_template
+P0773,My brother buy a chair.,Mi hermano compra una silla.,generated_template
+P0774,The customer have a pen.,El cliente tiene un bolígrafo.,generated_template
+P0775,The teacher have a ticket.,El profesor tiene un boleto.,generated_template
+P0776,My sister want a table.,Mi hermana quiere una mesa.,generated_template
+P0777,They need a sandwich.,Ellos necesitan un sándwich.,generated_template
+P0778,Open the door.,Abre la puerta.,handwritten_extra
+P0779,I buy a ticket.,Yo compro un boleto.,generated_template
+P0780,You have a newspaper.,Tú tienes un periódico.,generated_template
+P0781,I buy some help.,Yo compro algo de ayuda.,generated_template
+P0782,The teacher have a taxi.,El profesor tiene un taxi.,generated_template
+P0783,The student have water.,El estudiante tiene agua.,generated_template
+P0784,I would like water.,Quisiera agua.,handwritten_extra
+P0785,They like a chair.,Ellos prefieren una silla.,generated_template
+P0786,My sister have a coffee.,Mi hermana tiene un café.,generated_template
+P0787,You buy a pen.,Tú compras un bolígrafo.,generated_template
+P0788,We see a newspaper.,Nosotros vemos un periódico.,generated_template
+P0789,The teacher see a table.,El profesor ve una mesa.,generated_template
+P0790,I buy a table.,Yo compro una mesa.,generated_template
+P0791,The customer need a room.,El cliente necesita una habitación.,generated_template
+P0792,The student have the address.,El estudiante tiene la dirección.,generated_template
+P0793,The customer need a chair.,El cliente necesita una silla.,generated_template
+P0794,We need a room.,Nosotros necesitamos una habitación.,generated_template
+P0795,My brother buy a phone.,Mi hermano compra un teléfono.,generated_template
+P0796,My sister buy an umbrella.,Mi hermana compra un paraguas.,generated_template
+P0797,The student have a bag.,El estudiante tiene una bolsa.,generated_template
+P0798,We want a receipt.,Nosotros queremos un recibo.,generated_template
+P0799,You see a taxi.,Tú ves un taxi.,generated_template
+P0800,You want a map.,Tú quieres un mapa.,generated_template
+P0801,The student have a computer.,El estudiante tiene una computadora.,generated_template
+P0802,I want a coffee.,Yo quiero un café.,generated_template
+P0803,We need a taxi.,Nosotros necesitamos un taxi.,generated_template
+P0804,You need a reservation.,Tú necesitas una reserva.,generated_template
+P0805,My brother need a chair.,Mi hermano necesita una silla.,generated_template
+P0806,I like the address.,Yo prefiero la dirección.,generated_template
+P0807,The customer like a room.,El cliente prefiere una habitación.,generated_template
+P0808,We need a chair.,Nosotros necesitamos una silla.,generated_template
+P0809,The customer like a table.,El cliente prefiere una mesa.,generated_template
+P0810,They want a bag.,Ellos quieren una bolsa.,generated_template
+P0811,My sister see some help.,Mi hermana ve algo de ayuda.,generated_template
+P0812,We see a bag.,Nosotros vemos una bolsa.,generated_template
+P0813,You buy a table.,Tú compras una mesa.,generated_template
+P0814,I like a taxi.,Yo prefiero un taxi.,generated_template
+P0815,The teacher want a sandwich.,El profesor quiere un sándwich.,generated_template
+P0816,The student need a reservation.,El estudiante necesita una reserva.,generated_template
+P0817,See you tomorrow.,Hasta mañana.,handwritten_extra
+P0818,The driver have a reservation.,El conductor tiene una reserva.,generated_template
+P0819,I like a sandwich.,Yo prefiero un sándwich.,generated_template
+P0820,I see a room.,Yo veo una habitación.,generated_template
+P0821,The customer buy a sandwich.,El cliente compra un sándwich.,generated_template
+P0822,The student want a receipt.,El estudiante quiere un recibo.,generated_template
+P0823,I want a chair.,Yo quiero una silla.,generated_template
+P0824,The customer need a computer.,El cliente necesita una computadora.,generated_template
+P0825,They need the address.,Ellos necesitan la dirección.,generated_template
+P0826,The teacher buy a reservation.,El profesor compra una reserva.,generated_template
+P0827,The teacher buy a coffee.,El profesor compra un café.,generated_template
+P0828,The teacher like a chair.,El profesor prefiere una silla.,generated_template
+P0829,I see an umbrella.,Yo veo un paraguas.,generated_template
+P0830,You like some help.,Tú prefieres algo de ayuda.,generated_template
+P0831,My sister like a table.,Mi hermana prefiere una mesa.,generated_template
+P0832,The student like an umbrella.,El estudiante prefiere un paraguas.,generated_template
+P0833,They buy an umbrella.,Ellos compran un paraguas.,generated_template
+P0834,You have a receipt.,Tú tienes un recibo.,generated_template
+P0835,My brother have a phone.,Mi hermano tiene un teléfono.,generated_template
+P0836,The driver see a phone.,El conductor ve un teléfono.,generated_template
+P0837,My sister see a book.,Mi hermana ve un libro.,generated_template
+P0838,My sister need a taxi.,Mi hermana necesita un taxi.,generated_template
+P0839,My brother need a phone.,Mi hermano necesita un teléfono.,generated_template
+P0840,They buy some help.,Ellos compran algo de ayuda.,generated_template
+P0841,My brother like a coffee.,Mi hermano prefiere un café.,generated_template
+P0842,My brother need a table.,Mi hermano necesita una mesa.,generated_template
+P0843,I have some help.,Yo tengo algo de ayuda.,generated_template
+P0844,The driver need a pen.,El conductor necesita un bolígrafo.,generated_template
+P0845,The driver see a chair.,El conductor ve una silla.,generated_template
+P0846,They need a phone.,Ellos necesitan un teléfono.,generated_template
+P0847,Can we start now?,¿Podemos empezar ahora?,handwritten_extra
+P0848,My brother buy a book.,Mi hermano compra un libro.,generated_template
+P0849,The customer have a reservation.,El cliente tiene una reserva.,generated_template
+P0850,I want a pen.,Yo quiero un bolígrafo.,generated_template
+P0851,My brother have a pen.,Mi hermano tiene un bolígrafo.,generated_template
+P0852,You buy water.,Tú compras agua.,generated_template
+P0853,They buy a reservation.,Ellos compran una reserva.,generated_template
+P0854,My brother see some help.,Mi hermano ve algo de ayuda.,generated_template
+P0855,The customer need the address.,El cliente necesita la dirección.,generated_template
+P0856,I buy water.,Yo compro agua.,generated_template
+P0857,My brother like a chair.,Mi hermano prefiere una silla.,generated_template
+P0858,We have a coffee.,Nosotros tenemos un café.,generated_template
+P0859,The student have a receipt.,El estudiante tiene un recibo.,generated_template
+P0860,The customer like a computer.,El cliente prefiere una computadora.,generated_template
+P0861,I need a table.,Yo necesito una mesa.,generated_template
+P0862,We want a ticket.,Nosotros queremos un boleto.,generated_template
+P0863,The teacher want a room.,El profesor quiere una habitación.,generated_template
+P0864,I want a receipt.,Yo quiero un recibo.,generated_template
+P0865,We have a taxi.,Nosotros tenemos un taxi.,generated_template
+P0866,My sister like a phone.,Mi hermana prefiere un teléfono.,generated_template
+P0867,We see a room.,Nosotros vemos una habitación.,generated_template
+P0868,You have a reservation.,Tú tienes una reserva.,generated_template
+P0869,The teacher like a coffee.,El profesor prefiere un café.,generated_template
+P0870,The student have a phone.,El estudiante tiene un teléfono.,generated_template
+P0871,We see a map.,Nosotros vemos un mapa.,generated_template
+P0872,My brother see a sandwich.,Mi hermano ve un sándwich.,generated_template
+P0873,The driver want a bag.,El conductor quiere una bolsa.,generated_template
+P0874,They need a receipt.,Ellos necesitan un recibo.,generated_template
+P0875,We like a phone.,Nosotros preferimos un teléfono.,generated_template
+P0876,The student like a reservation.,El estudiante prefiere una reserva.,generated_template
+P0877,We buy a computer.,Nosotros compramos una computadora.,generated_template
+P0878,We want some help.,Nosotros queremos algo de ayuda.,generated_template
+P0879,The teacher like a bag.,El profesor prefiere una bolsa.,generated_template
+P0880,You have a pen.,Tú tienes un bolígrafo.,generated_template
+P0881,The customer like a receipt.,El cliente prefiere un recibo.,generated_template
+P0882,I have a book.,Yo tengo un libro.,generated_template
+P0883,The driver like the address.,El conductor prefiere la dirección.,generated_template
+P0884,The customer have a receipt.,El cliente tiene un recibo.,generated_template
+P0885,My brother like a phone.,Mi hermano prefiere un teléfono.,generated_template
+P0886,My brother have a ticket.,Mi hermano tiene un boleto.,generated_template
+P0887,My sister have a receipt.,Mi hermana tiene un recibo.,generated_template
+P0888,They need a bag.,Ellos necesitan una bolsa.,generated_template
+P0889,The student want water.,El estudiante quiere agua.,generated_template
+P0890,They see a reservation.,Ellos ven una reserva.,generated_template
+P0891,The teacher like an umbrella.,El profesor prefiere un paraguas.,generated_template
+P0892,They buy a taxi.,Ellos compran un taxi.,generated_template
+P0893,We buy a reservation.,Nosotros compramos una reserva.,generated_template
+P0894,The customer like some help.,El cliente prefiere algo de ayuda.,generated_template
+P0895,You see a ticket.,Tú ves un boleto.,generated_template
+P0896,The customer want the address.,El cliente quiere la dirección.,generated_template
+P0897,My sister like a room.,Mi hermana prefiere una habitación.,generated_template
+P0898,The teacher like a newspaper.,El profesor prefiere un periódico.,generated_template
+P0899,The driver like a chair.,El conductor prefiere una silla.,generated_template
+P0900,The student have a taxi.,El estudiante tiene un taxi.,generated_template
+P0901,The student like a pen.,El estudiante prefiere un bolígrafo.,generated_template
+P0902,The customer see a map.,El cliente ve un mapa.,generated_template
+P0903,The student see an umbrella.,El estudiante ve un paraguas.,generated_template
+P0904,You have a room.,Tú tienes una habitación.,generated_template
+P0905,My sister need a coffee.,Mi hermana necesita un café.,generated_template
+P0906,The student see a bag.,El estudiante ve una bolsa.,generated_template
+P0907,The teacher see a receipt.,El profesor ve un recibo.,generated_template
+P0908,My sister see a pen.,Mi hermana ve un bolígrafo.,generated_template
+P0909,Good morning.,Buenos días.,handwritten_extra
+P0910,You buy a sandwich.,Tú compras un sándwich.,generated_template
+P0911,I like a book.,Yo prefiero un libro.,generated_template
+P0912,The customer want a taxi.,El cliente quiere un taxi.,generated_template
+P0913,My brother like a taxi.,Mi hermano prefiere un taxi.,generated_template
+P0914,My brother need a newspaper.,Mi hermano necesita un periódico.,generated_template
+P0915,My sister need a reservation.,Mi hermana necesita una reserva.,generated_template
+P0916,The teacher want a chair.,El profesor quiere una silla.,generated_template
+P0917,They like a taxi.,Ellos prefieren un taxi.,generated_template
+P0918,You like a computer.,Tú prefieres una computadora.,generated_template
+P0919,We need a newspaper.,Nosotros necesitamos un periódico.,generated_template
+P0920,The driver see a receipt.,El conductor ve un recibo.,generated_template
+P0921,My sister need a chair.,Mi hermana necesita una silla.,generated_template
+P0922,The customer want a sandwich.,El cliente quiere un sándwich.,generated_template
+P0923,You like a chair.,Tú prefieres una silla.,generated_template
+P0924,They want some help.,Ellos quieren algo de ayuda.,generated_template
+P0925,They have a chair.,Ellos tienen una silla.,generated_template
+P0926,The teacher see an umbrella.,El profesor ve un paraguas.,generated_template
+P0927,The driver like some help.,El conductor prefiere algo de ayuda.,generated_template
+P0928,The teacher like the address.,El profesor prefiere la dirección.,generated_template
+P0929,The teacher buy a pen.,El profesor compra un bolígrafo.,generated_template
+P0930,I do not understand.,No entiendo.,handwritten_extra
+P0931,You see a bag.,Tú ves una bolsa.,generated_template
+P0932,My brother buy a receipt.,Mi hermano compra un recibo.,generated_template
+P0933,I have a phone.,Yo tengo un teléfono.,generated_template
+P0934,My brother need a reservation.,Mi hermano necesita una reserva.,generated_template
+P0935,My sister have a ticket.,Mi hermana tiene un boleto.,generated_template
+P0936,The teacher see a bag.,El profesor ve una bolsa.,generated_template
+P0937,You buy a receipt.,Tú compras un recibo.,generated_template
+P0938,We like an umbrella.,Nosotros preferimos un paraguas.,generated_template
+P0939,My brother want a ticket.,Mi hermano quiere un boleto.,generated_template
+P0940,The student want a chair.,El estudiante quiere una silla.,generated_template
+P0941,The driver buy a newspaper.,El conductor compra un periódico.,generated_template
+P0942,The driver see a bag.,El conductor ve una bolsa.,generated_template
+P0943,My sister want a taxi.,Mi hermana quiere un taxi.,generated_template
+P0944,You like a table.,Tú prefieres una mesa.,generated_template
+P0945,My sister need some help.,Mi hermana necesita algo de ayuda.,generated_template
+P0946,The customer want a bag.,El cliente quiere una bolsa.,generated_template
+P0947,You see a phone.,Tú ves un teléfono.,generated_template
+P0948,The customer want an umbrella.,El cliente quiere un paraguas.,generated_template
+P0949,The teacher see the address.,El profesor ve la dirección.,generated_template
+P0950,My brother see a ticket.,Mi hermano ve un boleto.,generated_template
+P0951,You have a bag.,Tú tienes una bolsa.,generated_template
+P0952,My sister see a computer.,Mi hermana ve una computadora.,generated_template
+P0953,You need some help.,Tú necesitas algo de ayuda.,generated_template
+P0954,The student buy a computer.,El estudiante compra una computadora.,generated_template
+P0955,The driver need water.,El conductor necesita agua.,generated_template
+P0956,My sister buy a table.,Mi hermana compra una mesa.,generated_template
+P0957,The teacher have a pen.,El profesor tiene un bolígrafo.,generated_template
+P0958,The student like a room.,El estudiante prefiere una habitación.,generated_template
+P0959,They see a newspaper.,Ellos ven un periódico.,generated_template
+P0960,The customer buy a table.,El cliente compra una mesa.,generated_template
+P0961,The driver buy a phone.,El conductor compra un teléfono.,generated_template
+P0962,I buy a computer.,Yo compro una computadora.,generated_template
+P0963,My brother see a newspaper.,Mi hermano ve un periódico.,generated_template
+P0964,You see a receipt.,Tú ves un recibo.,generated_template
+P0965,The driver have some help.,El conductor tiene algo de ayuda.,generated_template
+P0966,The student want an umbrella.,El estudiante quiere un paraguas.,generated_template
+P0967,I need a ticket.,Yo necesito un boleto.,generated_template
+P0968,I buy a bag.,Yo compro una bolsa.,generated_template
+P0969,My sister need an umbrella.,Mi hermana necesita un paraguas.,generated_template
+P0970,They have a book.,Ellos tienen un libro.,generated_template
+P0971,The customer buy a reservation.,El cliente compra una reserva.,generated_template
+P0972,You have a phone.,Tú tienes un teléfono.,generated_template
+P0973,I see a table.,Yo veo una mesa.,generated_template
+P0974,The teacher want an umbrella.,El profesor quiere un paraguas.,generated_template
+P0975,My sister see water.,Mi hermana ve agua.,generated_template
+P0976,We have a ticket.,Nosotros tenemos un boleto.,generated_template
+P0977,We need the address.,Nosotros necesitamos la dirección.,generated_template
+P0978,The teacher need a reservation.,El profesor necesita una reserva.,generated_template
+P0979,The student buy water.,El estudiante compra agua.,generated_template
+P0980,They see an umbrella.,Ellos ven un paraguas.,generated_template
+P0981,The student need some help.,El estudiante necesita algo de ayuda.,generated_template
+P0982,The teacher want some help.,El profesor quiere algo de ayuda.,generated_template
+P0983,The driver need an umbrella.,El conductor necesita un paraguas.,generated_template
+P0984,The customer need a taxi.,El cliente necesita un taxi.,generated_template
+P0985,The driver have a bag.,El conductor tiene una bolsa.,generated_template
+P0986,The customer see a table.,El cliente ve una mesa.,generated_template
+P0987,My brother buy a ticket.,Mi hermano compra un boleto.,generated_template
+P0988,My brother need a receipt.,Mi hermano necesita un recibo.,generated_template
+P0989,We see a table.,Nosotros vemos una mesa.,generated_template
+P0990,My sister have a book.,Mi hermana tiene un libro.,generated_template
+P0991,My brother see an umbrella.,Mi hermano ve un paraguas.,generated_template
+P0992,The student want the address.,El estudiante quiere la dirección.,generated_template
+P0993,My brother like a map.,Mi hermano prefiere un mapa.,generated_template
+P0994,My brother like water.,Mi hermano prefiere agua.,generated_template
+P0995,The customer want a book.,El cliente quiere un libro.,generated_template
+P0996,The student see a phone.,El estudiante ve un teléfono.,generated_template
+P0997,The teacher like a book.,El profesor prefiere un libro.,generated_template
+P0998,The driver see a table.,El conductor ve una mesa.,generated_template
+P0999,The customer need a coffee.,El cliente necesita un café.,generated_template
+P1000,The customer like a sandwich.,El cliente prefiere un sándwich.,generated_template
+P1001,My brother buy water.,Mi hermano compra agua.,generated_template
+P1002,I like a computer.,Yo prefiero una computadora.,generated_template
+P1003,The customer see water.,El cliente ve agua.,generated_template
+P1004,My brother buy a sandwich.,Mi hermano compra un sándwich.,generated_template
+P1005,They have a table.,Ellos tienen una mesa.,generated_template
+P1006,My sister buy a chair.,Mi hermana compra una silla.,generated_template
+P1007,The teacher have water.,El profesor tiene agua.,generated_template
+P1008,You buy some help.,Tú compras algo de ayuda.,generated_template
+P1009,The student need water.,El estudiante necesita agua.,generated_template
+P1010,They like a phone.,Ellos prefieren un teléfono.,generated_template
+P1011,My brother have a reservation.,Mi hermano tiene una reserva.,generated_template
+P1012,We need a sandwich.,Nosotros necesitamos un sándwich.,generated_template
+P1013,The driver like a pen.,El conductor prefiere un bolígrafo.,generated_template
+P1014,We want a pen.,Nosotros queremos un bolígrafo.,generated_template
+P1015,I see a bag.,Yo veo una bolsa.,generated_template
+P1016,My sister have a computer.,Mi hermana tiene una computadora.,generated_template
+P1017,My brother want a coffee.,Mi hermano quiere un café.,generated_template
+P1018,The driver like a ticket.,El conductor prefiere un boleto.,generated_template
+P1019,The driver need a computer.,El conductor necesita una computadora.,generated_template
+P1020,We like a book.,Nosotros preferimos un libro.,generated_template
+P1021,You buy a newspaper.,Tú compras un periódico.,generated_template
+P1022,We see a computer.,Nosotros vemos una computadora.,generated_template
+P1023,The driver buy a map.,El conductor compra un mapa.,generated_template
+P1024,The student have a sandwich.,El estudiante tiene un sándwich.,generated_template
+P1025,My brother like a book.,Mi hermano prefiere un libro.,generated_template
+P1026,My sister buy a reservation.,Mi hermana compra una reserva.,generated_template
+P1027,They like a pen.,Ellos prefieren un bolígrafo.,generated_template
+P1028,The driver have a phone.,El conductor tiene un teléfono.,generated_template
+P1029,I like a pen.,Yo prefiero un bolígrafo.,generated_template
+P1030,My sister need a ticket.,Mi hermana necesita un boleto.,generated_template
+P1031,The teacher see a pen.,El profesor ve un bolígrafo.,generated_template
+P1032,My brother like a sandwich.,Mi hermano prefiere un sándwich.,generated_template
+P1033,You need a ticket.,Tú necesitas un boleto.,generated_template
+P1034,The driver want a taxi.,El conductor quiere un taxi.,generated_template
+P1035,My brother like a receipt.,Mi hermano prefiere un recibo.,generated_template
+P1036,The student buy a book.,El estudiante compra un libro.,generated_template
+P1037,They want a map.,Ellos quieren un mapa.,generated_template
+P1038,My brother buy a newspaper.,Mi hermano compra un periódico.,generated_template
+P1039,The teacher want water.,El profesor quiere agua.,generated_template
+P1040,My brother have a table.,Mi hermano tiene una mesa.,generated_template
+P1041,I want some help.,Yo quiero algo de ayuda.,generated_template
+P1042,My sister see a bag.,Mi hermana ve una bolsa.,generated_template
+P1043,My brother have some help.,Mi hermano tiene algo de ayuda.,generated_template
+P1044,My brother see the address.,Mi hermano ve la dirección.,generated_template
+P1045,You like a ticket.,Tú prefieres un boleto.,generated_template
+P1046,The teacher buy a receipt.,El profesor compra un recibo.,generated_template
+P1047,The teacher want the address.,El profesor quiere la dirección.,generated_template
+P1048,I like a reservation.,Yo prefiero una reserva.,generated_template
+P1049,I have a receipt.,Yo tengo un recibo.,generated_template
+P1050,I need a bag.,Yo necesito una bolsa.,generated_template
+P1051,The customer see a newspaper.,El cliente ve un periódico.,generated_template
+P1052,The customer want a coffee.,El cliente quiere un café.,generated_template
+P1053,I need an umbrella.,Yo necesito un paraguas.,generated_template
+P1054,We see a receipt.,Nosotros vemos un recibo.,generated_template
+P1055,We want a sandwich.,Nosotros queremos un sándwich.,generated_template
+P1056,We have a table.,Nosotros tenemos una mesa.,generated_template
+P1057,The customer want a table.,El cliente quiere una mesa.,generated_template
+P1058,I want water.,Yo quiero agua.,generated_template
+P1059,We have a computer.,Nosotros tenemos una computadora.,generated_template
+P1060,The teacher want a book.,El profesor quiere un libro.,generated_template
+P1061,I want a bag.,Yo quiero una bolsa.,generated_template
+P1062,The student buy a taxi.,El estudiante compra un taxi.,generated_template
+P1063,The driver like a reservation.,El conductor prefiere una reserva.,generated_template
+P1064,We like a table.,Nosotros preferimos una mesa.,generated_template
+P1065,We have an umbrella.,Nosotros tenemos un paraguas.,generated_template
+P1066,My brother need a map.,Mi hermano necesita un mapa.,generated_template
+P1067,The student buy a map.,El estudiante compra un mapa.,generated_template
+P1068,You want an umbrella.,Tú quieres un paraguas.,generated_template
+P1069,You need a phone.,Tú necesitas un teléfono.,generated_template
+P1070,We want water.,Nosotros queremos agua.,generated_template
+P1071,We want a book.,Nosotros queremos un libro.,generated_template
+P1072,The student buy a coffee.,El estudiante compra un café.,generated_template
+P1073,The customer see a ticket.,El cliente ve un boleto.,generated_template
+P1074,The student see the address.,El estudiante ve la dirección.,generated_template
+P1075,They need a room.,Ellos necesitan una habitación.,generated_template
+P1076,The teacher buy a taxi.,El profesor compra un taxi.,generated_template
+P1077,The student have a room.,El estudiante tiene una habitación.,generated_template
+P1078,The customer want a phone.,El cliente quiere un teléfono.,generated_template
+P1079,We buy a chair.,Nosotros compramos una silla.,generated_template
+P1080,The customer have the address.,El cliente tiene la dirección.,generated_template
+P1081,My brother have a book.,Mi hermano tiene un libro.,generated_template
+P1082,You want a chair.,Tú quieres una silla.,generated_template
+P1083,The customer need a ticket.,El cliente necesita un boleto.,generated_template
+P1084,The student buy a ticket.,El estudiante compra un boleto.,generated_template
+P1085,You buy a reservation.,Tú compras una reserva.,generated_template
+P1086,The teacher want a map.,El profesor quiere un mapa.,generated_template
+P1087,My brother want some help.,Mi hermano quiere algo de ayuda.,generated_template
+P1088,The teacher like a receipt.,El profesor prefiere un recibo.,generated_template
+P1089,The driver see a room.,El conductor ve una habitación.,generated_template
+P1090,The teacher have a chair.,El profesor tiene una silla.,generated_template
+P1091,My brother see a pen.,Mi hermano ve un bolígrafo.,generated_template
+P1092,I have a map.,Yo tengo un mapa.,generated_template
+P1093,My sister want a computer.,Mi hermana quiere una computadora.,generated_template
+P1094,The driver need a map.,El conductor necesita un mapa.,generated_template
+P1095,The driver see water.,El conductor ve agua.,generated_template
+P1096,My brother like a ticket.,Mi hermano prefiere un boleto.,generated_template
+P1097,The driver have a coffee.,El conductor tiene un café.,generated_template
+P1098,You buy a bag.,Tú compras una bolsa.,generated_template
+P1099,The teacher see a book.,El profesor ve un libro.,generated_template
+P1100,My brother like a pen.,Mi hermano prefiere un bolígrafo.,generated_template
+P1101,I like a ticket.,Yo prefiero un boleto.,generated_template
+P1102,The customer need a receipt.,El cliente necesita un recibo.,generated_template
+P1103,My sister like a map.,Mi hermana prefiere un mapa.,generated_template
+P1104,The student see a reservation.,El estudiante ve una reserva.,generated_template
+P1105,We see a pen.,Nosotros vemos un bolígrafo.,generated_template
+P1106,My sister buy the address.,Mi hermana compra la dirección.,generated_template
+P1107,My brother want a taxi.,Mi hermano quiere un taxi.,generated_template
+P1108,My sister see a ticket.,Mi hermana ve un boleto.,generated_template
+P1109,You need a newspaper.,Tú necesitas un periódico.,generated_template
+P1110,The driver have a table.,El conductor tiene una mesa.,generated_template
+P1111,The student want a map.,El estudiante quiere un mapa.,generated_template
+P1112,I like water.,Yo prefiero agua.,generated_template
+P1113,I want a table.,Yo quiero una mesa.,generated_template
+P1114,My brother like a reservation.,Mi hermano prefiere una reserva.,generated_template
+P1115,The customer see a phone.,El cliente ve un teléfono.,generated_template
+P1116,The driver buy a book.,El conductor compra un libro.,generated_template
+P1117,The student buy a bag.,El estudiante compra una bolsa.,generated_template
+P1118,The driver see the address.,El conductor ve la dirección.,generated_template
+P1119,The teacher like a reservation.,El profesor prefiere una reserva.,generated_template
+P1120,I need a chair.,Yo necesito una silla.,generated_template
+P1121,The customer have a taxi.,El cliente tiene un taxi.,generated_template
+P1122,The customer want a room.,El cliente quiere una habitación.,generated_template
+P1123,My sister have a chair.,Mi hermana tiene una silla.,generated_template
+P1124,The driver need a reservation.,El conductor necesita una reserva.,generated_template
+P1125,The teacher have a bag.,El profesor tiene una bolsa.,generated_template
+P1126,My sister want an umbrella.,Mi hermana quiere un paraguas.,generated_template
+P1127,My brother have a bag.,Mi hermano tiene una bolsa.,generated_template
+P1128,The student want a pen.,El estudiante quiere un bolígrafo.,generated_template
+P1129,The student like a receipt.,El estudiante prefiere un recibo.,generated_template
+P1130,My brother buy a pen.,Mi hermano compra un bolígrafo.,generated_template
+P1131,The student see water.,El estudiante ve agua.,generated_template
+P1132,They see a computer.,Ellos ven una computadora.,generated_template
+P1133,You see a table.,Tú ves una mesa.,generated_template
+P1134,We want a coffee.,Nosotros queremos un café.,generated_template
+P1135,My brother need a taxi.,Mi hermano necesita un taxi.,generated_template
+P1136,The student like some help.,El estudiante prefiere algo de ayuda.,generated_template
+P1137,The driver want a ticket.,El conductor quiere un boleto.,generated_template
+P1138,The customer see a coffee.,El cliente ve un café.,generated_template
+P1139,I like a bag.,Yo prefiero una bolsa.,generated_template
+P1140,We have a newspaper.,Nosotros tenemos un periódico.,generated_template
+P1141,My brother see a chair.,Mi hermano ve una silla.,generated_template
+P1142,My brother need the address.,Mi hermano necesita la dirección.,generated_template
+P1143,My sister want a bag.,Mi hermana quiere una bolsa.,generated_template
+P1144,The customer see a room.,El cliente ve una habitación.,generated_template
+P1145,The customer see a chair.,El cliente ve una silla.,generated_template
+P1146,My sister see a table.,Mi hermana ve una mesa.,generated_template
+P1147,The customer need a phone.,El cliente necesita un teléfono.,generated_template
+P1148,They buy a computer.,Ellos compran una computadora.,generated_template
+P1149,They want a phone.,Ellos quieren un teléfono.,generated_template
+P1150,I see a newspaper.,Yo veo un periódico.,generated_template
+P1151,I have a pen.,Yo tengo un bolígrafo.,generated_template
+P1152,My brother have a taxi.,Mi hermano tiene un taxi.,generated_template
+P1153,The driver buy water.,El conductor compra agua.,generated_template
+P1154,My brother have a computer.,Mi hermano tiene una computadora.,generated_template
+P1155,My sister have some help.,Mi hermana tiene algo de ayuda.,generated_template
+P1156,The driver want an umbrella.,El conductor quiere un paraguas.,generated_template
+P1157,The customer need a reservation.,El cliente necesita una reserva.,generated_template
+P1158,The student see a coffee.,El estudiante ve un café.,generated_template
+P1159,We buy a taxi.,Nosotros compramos un taxi.,generated_template
+P1160,They buy water.,Ellos compran agua.,generated_template
+P1161,My sister want a book.,Mi hermana quiere un libro.,generated_template
+P1162,They have the address.,Ellos tienen la dirección.,generated_template
+P1163,You see a room.,Tú ves una habitación.,generated_template
+P1164,My sister need a sandwich.,Mi hermana necesita un sándwich.,generated_template
+P1165,The teacher need a computer.,El profesor necesita una computadora.,generated_template
+P1166,The driver see an umbrella.,El conductor ve un paraguas.,generated_template
+P1167,The customer have a newspaper.,El cliente tiene un periódico.,generated_template
+P1168,The customer need an umbrella.,El cliente necesita un paraguas.,generated_template
+P1169,The student need a newspaper.,El estudiante necesita un periódico.,generated_template
+P1170,We have a sandwich.,Nosotros tenemos un sándwich.,generated_template
+P1171,My sister need a map.,Mi hermana necesita un mapa.,generated_template
+P1172,You buy a ticket.,Tú compras un boleto.,generated_template
+P1173,My brother want a pen.,Mi hermano quiere un bolígrafo.,generated_template
+P1174,The driver like a bag.,El conductor prefiere una bolsa.,generated_template
+P1175,You want a ticket.,Tú quieres un boleto.,generated_template
+P1176,I have the address.,Yo tengo la dirección.,generated_template
+P1177,The teacher buy a sandwich.,El profesor compra un sándwich.,generated_template
+P1178,They see a phone.,Ellos ven un teléfono.,generated_template
+P1179,My sister like the address.,Mi hermana prefiere la dirección.,generated_template
+P1180,My brother want a room.,Mi hermano quiere una habitación.,generated_template
+P1181,I want a reservation.,Yo quiero una reserva.,generated_template
+P1182,My sister need a pen.,Mi hermana necesita un bolígrafo.,generated_template
+P1183,The teacher need a phone.,El profesor necesita un teléfono.,generated_template
+P1184,The customer buy a taxi.,El cliente compra un taxi.,generated_template
+P1185,My brother want a map.,Mi hermano quiere un mapa.,generated_template
+P1186,We see the address.,Nosotros vemos la dirección.,generated_template
+P1187,We see water.,Nosotros vemos agua.,generated_template
+P1188,My brother want a newspaper.,Mi hermano quiere un periódico.,generated_template
+P1189,I have water.,Yo tengo agua.,generated_template
+P1190,You see the address.,Tú ves la dirección.,generated_template
+P1191,The student see a computer.,El estudiante ve una computadora.,generated_template
+P1192,The student have a reservation.,El estudiante tiene una reserva.,generated_template
+P1193,My sister have an umbrella.,Mi hermana tiene un paraguas.,generated_template
+P1194,We see a sandwich.,Nosotros vemos un sándwich.,generated_template
+P1195,They want a taxi.,Ellos quieren un taxi.,generated_template
+P1196,The driver like a room.,El conductor prefiere una habitación.,generated_template
+P1197,The teacher see a reservation.,El profesor ve una reserva.,generated_template
+P1198,I see water.,Yo veo agua.,generated_template
+P1199,My sister like a chair.,Mi hermana prefiere una silla.,generated_template
+P1200,I see a reservation.,Yo veo una reserva.,generated_template
+P1201,We like a ticket.,Nosotros preferimos un boleto.,generated_template
+P1202,My sister like a reservation.,Mi hermana prefiere una reserva.,generated_template
+P1203,We want a phone.,Nosotros queremos un teléfono.,generated_template
+P1204,The student buy a receipt.,El estudiante compra un recibo.,generated_template
+P1205,The teacher want a taxi.,El profesor quiere un taxi.,generated_template
+P1206,The customer like an umbrella.,El cliente prefiere un paraguas.,generated_template
+P1207,I have a bag.,Yo tengo una bolsa.,generated_template
+P1208,The customer see a computer.,El cliente ve una computadora.,generated_template
+P1209,They want a receipt.,Ellos quieren un recibo.,generated_template
+P1210,I like a chair.,Yo prefiero una silla.,generated_template
+P1211,The customer buy a bag.,El cliente compra una bolsa.,generated_template
+P1212,What is your name?,¿Cómo te llamas?,handwritten_extra
+P1213,You have some help.,Tú tienes algo de ayuda.,generated_template
+P1214,My brother have the address.,Mi hermano tiene la dirección.,generated_template
+P1215,They have a taxi.,Ellos tienen un taxi.,generated_template
+P1216,We see some help.,Nosotros vemos algo de ayuda.,generated_template
+P1217,My brother see water.,Mi hermano ve agua.,generated_template
+P1218,I need some help.,Yo necesito algo de ayuda.,generated_template
+P1219,The customer buy a ticket.,El cliente compra un boleto.,generated_template
+P1220,My sister see a coffee.,Mi hermana ve un café.,generated_template
